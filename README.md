@@ -8,7 +8,6 @@ A full-stack application for managing and browsing characters, built with Next.j
 full-stack-task/
 ├── backend/          # NestJS GraphQL API
 ├── frontend/         # Next.js React Application
-└── task-description.md
 ```
 
 ## Quick Start
